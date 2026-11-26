@@ -1,0 +1,6 @@
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.Views.accueil.resources
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.csproj.GenerateResource.cache
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.AssemblyInfoInputs.cache
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.AssemblyInfo.cs
+C:\Users\r.amblard\source\repos\borne_vente_b2\borne_vente_b2\obj\Debug\net10.0-windows\borne_vente_b2.csproj.CoreCompileInputs.cache
