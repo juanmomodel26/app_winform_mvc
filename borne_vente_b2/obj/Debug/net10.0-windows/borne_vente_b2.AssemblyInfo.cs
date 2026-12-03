@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("borne_vente_b2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55dd013c95f6129d5d8806a8652de26624d01abd")]
 [assembly: System.Reflection.AssemblyProductAttribute("borne_vente_b2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("borne_vente_b2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

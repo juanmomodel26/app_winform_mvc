@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kM0nVm6lMAo=",
+  "dgSpecHash": "QZUPHN5jWj4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\borne_vente_b2\\borne_vente_b2.csproj",
+  "projectFilePath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\borne_vente_b2.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\r.amblard\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
     "C:\\Users\\r.amblard\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",

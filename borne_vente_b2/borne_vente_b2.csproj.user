@@ -4,5 +4,8 @@
     <Compile Update="Views\accueil.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Views\ProduitCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

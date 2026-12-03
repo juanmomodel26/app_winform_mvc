@@ -202,11 +202,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\borne_vente_b2\\borne_vente_b2.csproj",
+      "projectUniqueName": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\borne_vente_b2.csproj",
       "projectName": "borne_vente_b2",
-      "projectPath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\borne_vente_b2\\borne_vente_b2.csproj",
+      "projectPath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\borne_vente_b2.csproj",
       "packagesPath": "C:\\Users\\r.amblard\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\borne_vente_b2\\obj\\",
+      "outputPath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

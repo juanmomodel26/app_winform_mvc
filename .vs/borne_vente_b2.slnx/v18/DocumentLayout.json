@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\views\\produitcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\views\\produitcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\views\\produitcard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\views\\produitcard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\views\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\views\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\models\\classproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\models\\classproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\models\\classlisteproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\models\\classlisteproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|c:\\users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867AB90-9E76-098B-F651-78EF6D888380}|borne_vente_b2\\borne_vente_b2.csproj|solutionrelative:borne_vente_b2\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProduitCard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\ProduitCard.Designer.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Views\\ProduitCard.Designer.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\ProduitCard.Designer.cs",
+              "RelativeToolTip": "borne_vente_b2\\Views\\ProduitCard.Designer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwDoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:13:51.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProduitCard.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\ProduitCard.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Views\\ProduitCard.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\ProduitCard.cs",
+              "RelativeToolTip": "borne_vente_b2\\Views\\ProduitCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:13:23.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "db.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Data\\db.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Data\\db.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Data\\db.cs",
+              "RelativeToolTip": "borne_vente_b2\\Data\\db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:20:08.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "accueil.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\accueil.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Views\\accueil.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Views\\accueil.cs",
+              "RelativeToolTip": "borne_vente_b2\\Views\\accueil.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:21:08.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "classProduit.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Models\\classProduit.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Models\\classProduit.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Models\\classProduit.cs",
+              "RelativeToolTip": "borne_vente_b2\\Models\\classProduit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:20:20.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "classlisteProduit.cs",
+              "DocumentMoniker": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Models\\classlisteProduit.cs",
+              "RelativeDocumentMoniker": "borne_vente_b2\\Models\\classlisteProduit.cs",
+              "ToolTip": "C:\\Users\\r.amblard\\source\\repos\\borne_vente_b2\\app_winform_mvc\\borne_vente_b2\\Models\\classlisteProduit.cs",
+              "RelativeToolTip": "borne_vente_b2\\Models\\classlisteProduit.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:20:11.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
