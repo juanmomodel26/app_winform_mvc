@@ -17,7 +17,7 @@ namespace MyApp.Models
 			db db = new db();
 
 			DataTable dt = db.BDD(
-				"SELECT Id_produit, nom_produit, prix_produit FROM produit");
+				"SELECT Id_produit, nom_produit, prix_produit, img FROM produit");
 
             foreach (DataRow row in dt.Rows)
             {
@@ -25,7 +25,8 @@ namespace MyApp.Models
 				{
                     Id_produit = Convert.ToInt32(row["Id_produit"]),
                     nom = row["nom_produit"].ToString(),
-                    prix = Convert.ToSingle(row["prix_produit"])
+                    prix = Convert.ToSingle(row["prix_produit"]),
+                    img = row["img"] == DBNull.Value ? "" : row["img"].ToString()
                 });
 			}
 			return list;
